@@ -1,4 +1,4 @@
-# Passfahrt
+# threejs-gpt – Passfahrt
 
 [Im Browser spielen](https://threejs-rpg.netlify.app) · Drei Minuten zum Ausprobieren, keine Installation nötig.
 
