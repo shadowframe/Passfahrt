@@ -1,0 +1,13 @@
+<!doctype html><html lang="de"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Passfahrt · DesertX</title>
+<style>
+body{margin:0;background:#cbe9cf;color:#fff;font:600 14px system-ui;touch-action:none;user-select:none}aside,nav,#home{position:fixed;backdrop-filter:blur(14px);background:#102e2dd9;border:1px solid #ffffff44;border-radius:22px;box-shadow:0 6px 25px #18352724}
+aside{top:14px;left:14px;padding:14px 22px;font-size:19px;letter-spacing:-.7px}small{display:block;color:#ffdc84;font:700 10px system-ui;letter-spacing:2px;margin-bottom:3px}
+nav{bottom:24px;left:50%;transform:translateX(-50%);padding:12px 19px;white-space:nowrap}button{color:white;font-size:24px;width:50px;height:50px;touch-action:none}#home{top:22px;right:22px}button:active{background:#ff8745!important}aside,nav{pointer-events:none}canvas{display:block;touch-action:none;cursor:crosshair;-webkit-touch-callout:none}
+@media(max-width:680px){nav{font-size:12px;padding:10px 14px}}
+#action{position:fixed;bottom:82px;left:50%;transform:translateX(-50%);border:none;background:#d83c26;border-radius:16px;width:max-content;padding:0 20px;font:bold 16px system-ui;box-shadow:0 4px 0 #87251b}#route{height:4px;background:#ffffff44;margin-top:8px}#bar{height:100%;background:#ffcb60}
+</style>
+<aside><small id="meter">DESERT X</small><span id="place"></span><div id="route"><div id="bar"></div></div></aside>
+<button id="home" aria-label="Zurück zum Start">↺</button>
+<button id="action">Aufsteigen</button>
+<nav id="tip"></nav>
+<script type="module" src="./game.js"></script></html>
